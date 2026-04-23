@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 34 100% 97%; /* #fdf6ee - neutral off-white quente */
+    --foreground: 20 14% 4%; /* #1c1917 */
+    --card: 34 100% 97%;
+    --card-foreground: 20 14% 4%;
+    --popover: 34 100% 97%;
+    --popover-foreground: 20 14% 4%;
+    --primary: 18 89% 40%; /* #c2410c - brand terracota */
+    --primary-foreground: 34 100% 97%;
+    --secondary: 34 40% 90%;
+    --secondary-foreground: 18 89% 10%;
+    --muted: 34 40% 90%;
+    --muted-foreground: 20 14% 40%;
+    --accent: 18 89% 95%;
+    --accent-foreground: 18 89% 40%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 60 9.1% 97.8%;
+    --border: 20 14% 90%;
+    --input: 20 14% 90%;
+    --ring: 18 89% 40%;
+    --radius: 1rem;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+  }
+
+  .dark {
+    --background: 20 14% 4%;
+    --foreground: 34 100% 97%;
+    --card: 20 14% 4%;
+    --card-foreground: 34 100% 97%;
+    --popover: 20 14% 4%;
+    --popover-foreground: 34 100% 97%;
+    --primary: 18 89% 45%;
+    --primary-foreground: 34 100% 97%;
+    --secondary: 20 14% 15%;
+    --secondary-foreground: 34 100% 97%;
+    --muted: 20 14% 15%;
+    --muted-foreground: 20 14% 60%;
+    --accent: 18 89% 15%;
+    --accent-foreground: 34 100% 97%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 60 9.1% 97.8%;
+    --border: 20 14% 15%;
+    --input: 20 14% 15%;
+    --ring: 18 89% 45%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

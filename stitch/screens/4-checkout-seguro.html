@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Maribella Atelier - Finalizar Compra</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#faf9f6",
+                        "primary": "#570000",
+                        "secondary-fixed-dim": "#ddc1ad",
+                        "inverse-surface": "#2f312f",
+                        "surface-dim": "#dbdad7",
+                        "on-tertiary-fixed-variant": "#1830c2",
+                        "tertiary": "#00137f",
+                        "on-primary-container": "#ff8371",
+                        "on-error": "#ffffff",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#8f0f07",
+                        "surface-variant": "#e3e2e0",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-highest": "#e3e2e0",
+                        "outline": "#8e706c",
+                        "inverse-primary": "#ffb4a8",
+                        "background": "#faf9f6",
+                        "surface-bright": "#faf9f6",
+                        "on-primary-fixed": "#410000",
+                        "secondary": "#6f5a49",
+                        "on-surface-variant": "#5a413d",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#e9e8e5",
+                        "on-tertiary-fixed": "#000c61",
+                        "outline-variant": "#e2bfb9",
+                        "primary-fixed": "#ffdad4",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#0021b9",
+                        "on-secondary-fixed": "#27180b",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#efeeeb",
+                        "surface-container-low": "#f4f3f1",
+                        "on-tertiary-container": "#94a0ff",
+                        "on-secondary-container": "#745f4d",
+                        "on-secondary-fixed-variant": "#564333",
+                        "surface-tint": "#b22b1d",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#dfe0ff",
+                        "primary-container": "#800000",
+                        "secondary-container": "#f7dac5",
+                        "secondary-fixed": "#faddc8",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#bcc2ff",
+                        "inverse-on-surface": "#f2f1ee"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif", "serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen antialiased selection:bg-primary-container selection:text-white">
+<!-- Top Navigation Placeholder - Simplified for Checkout Intent -->
+<header class="bg-surface/90 backdrop-blur-xl border-b border-surface-container w-full z-50 py-6 px-8 sticky top-0">
+<div class="max-w-[1920px] mx-auto flex justify-center items-center">
+<a class="font-headline text-3xl font-bold tracking-tighter text-primary" href="#">MARIBELLA</a>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 flex flex-col lg:flex-row gap-16 lg:gap-24 relative">
+<!-- Left Column: Checkout Form -->
+<div class="w-full lg:w-3/5 space-y-16">
+<div class="space-y-4">
+<h1 class="font-headline text-4xl md:text-5xl text-primary tracking-tight">Finalizar Compra</h1>
+<p class="font-body text-secondary text-lg">Por favor, preencha seus dados para finalizar sua compra com total segurança.</p>
+</div>
+<!-- Contact Information -->
+<section class="space-y-8">
+<h2 class="font-headline text-2xl text-primary border-b border-surface-container pb-4">Informações de Contato</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-secondary block" for="email">E-MAIL *</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant/30 focus:border-primary focus:ring-0 px-4 py-3 text-on-surface font-body transition-colors rounded-none placeholder-surface-dim" id="email" placeholder="exemplo@email.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-secondary block" for="phone">TELEFONE *</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant/30 focus:border-primary focus:ring-0 px-4 py-3 text-on-surface font-body transition-colors rounded-none placeholder-surface-dim" id="phone" placeholder="+34 600 000 000" type="tel"/>
+</div>
+</div>
+</section>
+<!-- Shipping Information -->
+<section class="space-y-8">
+<h2 class="font-headline text-2xl text-primary border-b border-surface-container pb-4">Endereço de Entrega</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-secondary block" for="firstName">NOME *</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant/30 focus:border-primary focus:ring-0 px-4 py-3 text-on-surface font-body transition-colors rounded-none" id="firstName" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-secondary block" for="lastName">SOBRENOME *</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant/30 focus:border-primary focus:ring-0 px-4 py-3 text-on-surface font-body transition-colors rounded-none" id="lastName" type="text"/>
+</div>
+<div class="space-y-2 md:col-span-2">
+<label class="font-label text-xs uppercase tracking-widest text-secondary block" for="address">ENDEREÇO COMPLETO *</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant/30 focus:border-primary focus:ring-0 px-4 py-3 text-on-surface font-body transition-colors rounded-none" id="address" placeholder="Rua, número, complemento" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-secondary block" for="city">CIDADE *</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant/30 focus:border-primary focus:ring-0 px-4 py-3 text-on-surface font-body transition-colors rounded-none" id="city" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-secondary block" for="postalCode">CEP *</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant/30 focus:border-primary focus:ring-0 px-4 py-3 text-on-surface font-body transition-colors rounded-none" id="postalCode" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-secondary block" for="country">PAÍS *</label>
+<select class="w-full bg-surface-container-low border-b border-outline-variant/30 focus:border-primary focus:ring-0 px-4 py-3 text-on-surface font-body transition-colors rounded-none appearance-none cursor-pointer" id="country">
+<option value="ES">Espanha</option>
+<option value="FR">França</option>
+<option value="IT">Itália</option>
+<option value="PT">Portugal</option>
+</select>
+</div>
+</div>
+</div>
+</section>
+<!-- Payment Information -->
+<section class="space-y-8">
+<h2 class="font-headline text-2xl text-primary border-b border-surface-container pb-4 flex justify-between items-center">Pagamento Seguro <span aria-hidden="true" class="material-symbols-outlined text-secondary">lock</span></h2>
+<div class="bg-surface-container-low p-8 rounded-sm space-y-8">
+<div class="space-y-4">
+<label class="flex items-center space-x-4 cursor-pointer group">
+<input checked="" class="text-primary-container focus:ring-primary-container border-outline-variant bg-surface" name="paymentMethod" type="radio"/>
+<span class="font-body text-on-surface group-hover:text-primary transition-colors flex items-center gap-2">
+                                Tarjeta de Crédito / Débito
+                                <span class="material-symbols-outlined text-secondary text-sm">credit_card</span>
+</span>
+</label>
+<div class="pl-8 space-y-6 pt-4">
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-secondary block" for="cardName">TITULAR DO CARTÃO</label>
+<input class="w-full bg-surface border-b border-outline-variant/50 focus:border-primary focus:ring-0 px-4 py-3 text-on-surface font-body transition-colors rounded-none" id="cardName" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-secondary block" for="cardNumber">NÚMERO DO CARTÃO</label>
+<div class="relative">
+<input class="w-full bg-surface border-b border-outline-variant/50 focus:border-primary focus:ring-0 px-4 py-3 text-on-surface font-body transition-colors rounded-none tracking-widest" id="cardNumber" placeholder="0000 0000 0000 0000" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-secondary block" for="expiryDate">DATA DE VALIDADE</label>
+<input class="w-full bg-surface border-b border-outline-variant/50 focus:border-primary focus:ring-0 px-4 py-3 text-on-surface font-body transition-colors rounded-none" id="expiryDate" placeholder="MM/YY" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-secondary block" for="cvv">CVV</label>
+<input class="w-full bg-surface border-b border-outline-variant/50 focus:border-primary focus:ring-0 px-4 py-3 text-on-surface font-body transition-colors rounded-none" id="cvv" placeholder="123" type="text"/>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant/20">
+<label class="flex items-center space-x-4 cursor-pointer group">
+<input class="text-primary-container focus:ring-primary-container border-outline-variant bg-surface" name="paymentMethod" type="radio"/>
+<span class="font-body text-on-surface group-hover:text-primary transition-colors flex items-center gap-2">PayPal <span class="material-symbols-outlined text-secondary text-sm">account_balance_wallet</span></span>
+</label>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Order Summary (Sticky) -->
+<div class="w-full lg:w-2/5">
+<div class="sticky top-32 bg-surface-container-low p-8 lg:p-12 space-y-10 shadow-[0_20px_40px_rgba(87,0,0,0.03)] rounded-sm">
+<h3 class="font-headline text-2xl text-primary border-b border-surface-container pb-4">Resumo do Pedido</h3>
+<div class="space-y-8">
+<!-- Item 1 -->
+<div class="flex gap-6 group cursor-pointer">
+<div class="w-24 h-32 bg-surface-container overflow-hidden shrink-0">
+<img alt="Silk camisole in deep burgundy on marble surface" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Silk camisole in deep burgundy on a clean white marble surface with soft natural lighting and elegant shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9P6z1DESiyBwxHJ5YbGx3tXavJHChE7fX5N21WFnq3o0M8q_1kNPuwSYHpraq9_REw6__7SPS3UXpHp_WXmnElp39-GW_C9BnVUhPshpQDjJuXdjkBUDxsn6sxJLa6jOijCQMJvyOev1kbY6FO1S7hEzrMkX-rqhXziujbrk2CXm6wD3ZRqpQYDGMdE63BL9bMM_eU8C9azvui0-WxxzYM3v0vwmxW7Hg-dXamQCIgXBdVDAPf2KGu6cSuQvkUUaiuKX7Vyus5FUi"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-1">
+<div>
+<h4 class="font-headline text-lg text-primary">Camisola de Seda Nocturne</h4>
+<p class="font-label text-xs uppercase tracking-widest text-secondary mt-1">COR: BORDEAUX | TAMANHO: M</p>
+</div>
+<div class="flex justify-between items-center mt-4">
+<span class="font-body text-sm text-secondary">Qtd: 1</span>
+<span class="font-body font-medium text-on-surface">185,00 R$</span>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-6 group cursor-pointer">
+<div class="w-24 h-32 bg-surface-container overflow-hidden shrink-0">
+<img alt="Lace delicate bra in nude beige on white sheet" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Delicate lace bralette in soft nude beige color resting on crisp white sheets with warm morning sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnB9cJ1iibW4wIyX2vS7jNIklTP87BAnLwcCTdWIXszrZncs6BJikT34oPIqkIbEAdlMICR1cNH_D0aJYzB-Vtk7wh-XKTLFwEdyhjk8nmyzdCtYsJy8ojNB0fJ-IP3MvVB7S7ZrJKVOMVIwAEK0Af8witlTKl89SmaMf20ghdPYJyfynXgPjg6F-rHSFEnlSsRqvUcSFUxGAzoCaYlyUuzEJpctt9fYxzkiNtyVdKtudC_h9PLTRhoKAcs8Nhn_6rNDNRNd1oSVf3"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-1">
+<div>
+<h4 class="font-headline text-lg text-primary">Bralette Éter Encaje</h4>
+<p class="font-label text-xs uppercase tracking-widest text-secondary mt-1">COR: NUDE | TAMANHO: P</p>
+</div>
+<div class="flex justify-between items-center mt-4">
+<span class="font-body text-sm text-secondary">Qtd: 1</span>
+<span class="font-body font-medium text-on-surface">120,00 R$</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Calculations -->
+<div class="pt-8 border-t border-outline-variant/30 space-y-4 font-body">
+<div class="flex justify-between text-secondary">
+<span>Subtotal</span>
+<span>305,00 R$</span>
+</div>
+<div class="flex justify-between text-secondary">
+<span>Frete Expresso (Atelier)</span>
+<span>15,00 R$</span>
+</div>
+<div class="flex justify-between items-center pt-6 border-t border-outline-variant/30 mt-4">
+<span class="font-headline text-xl text-primary">Total</span>
+<span class="font-headline text-2xl text-primary-container">320,00 R$</span>
+</div>
+<p class="font-label text-[10px] text-right uppercase tracking-widest text-secondary mt-1">TAXAS INCLUSAS</p>
+</div>
+<!-- CTA -->
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label text-sm uppercase tracking-[0.2em] py-5 rounded-md hover:opacity-90 transition-opacity flex justify-center items-center gap-3 shadow-[0_10px_30px_rgba(87,0,0,0.15)] mt-8" type="button"><span aria-hidden="true" class="material-symbols-outlined text-lg">shopping_bag</span> CONFIRMAR PAGAMENTO</button>
+<div class="text-center mt-6">
+<p class="font-body text-xs text-secondary flex items-center justify-center gap-1"><span class="material-symbols-outlined text-[16px]">shield</span> Transação criptografada e segura.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Simple Footer for Checkout -->
+<footer class="bg-surface-container py-12 mt-24 border-t border-surface-container-highest">
+<div class="max-w-7xl mx-auto px-8 text-center space-y-4">
+<h2 class="font-headline text-xl text-primary tracking-tighter">MARIBELLA</h2>
+<p class="font-label uppercase tracking-[0.2em] text-[10px] text-secondary">© 2024 MARIBELLA ATELIER. TODOS OS DIREITOS RESERVADOS.</p>
+</div>
+</footer>
+</body></html>

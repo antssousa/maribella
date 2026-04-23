@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Provador Virtual IA - MARIBELLA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#faf9f6",
+                        "primary": "#570000",
+                        "secondary-fixed-dim": "#ddc1ad",
+                        "inverse-surface": "#2f312f",
+                        "surface-dim": "#dbdad7",
+                        "on-tertiary-fixed-variant": "#1830c2",
+                        "tertiary": "#00137f",
+                        "on-primary-container": "#ff8371",
+                        "on-error": "#ffffff",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#8f0f07",
+                        "surface-variant": "#e3e2e0",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-highest": "#e3e2e0",
+                        "outline": "#8e706c",
+                        "inverse-primary": "#ffb4a8",
+                        "background": "#faf9f6",
+                        "surface-bright": "#faf9f6",
+                        "on-primary-fixed": "#410000",
+                        "secondary": "#6f5a49",
+                        "on-surface-variant": "#5a413d",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#e9e8e5",
+                        "on-tertiary-fixed": "#000c61",
+                        "outline-variant": "#e2bfb9",
+                        "primary-fixed": "#ffdad4",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#0021b9",
+                        "on-secondary-fixed": "#27180b",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#efeeeb",
+                        "surface-container-low": "#f4f3f1",
+                        "on-tertiary-container": "#94a0ff",
+                        "on-secondary-container": "#745f4d",
+                        "on-secondary-fixed-variant": "#564333",
+                        "surface-tint": "#b22b1d",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#dfe0ff",
+                        "primary-container": "#800000",
+                        "secondary-container": "#f7dac5",
+                        "secondary-fixed": "#faddc8",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#bcc2ff",
+                        "inverse-on-surface": "#f2f1ee"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(250, 249, 246, 0.6);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased min-h-screen flex flex-col pt-24">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 h-24 bg-[#faf9f6]/90 backdrop-blur-xl bg-surface-container-low/50">
+<div class="flex justify-between items-center px-12 max-w-[1920px] mx-auto h-full">
+<!-- Navigation Links -->
+<nav class="hidden md:flex gap-8">
+<a class="text-[#6f5a49] font-medium transition-colors hover:text-[#800000] hover:opacity-80 transition-all duration-500 scale-100 active:scale-[0.98] transition-transform font-serif tracking-widest uppercase text-sm" href="#">Coleções</a>
+<a class="text-[#6f5a49] font-medium transition-colors hover:text-[#800000] hover:opacity-80 transition-all duration-500 scale-100 active:scale-[0.98] transition-transform font-serif tracking-widest uppercase text-sm" href="#">Lingerie</a>
+<a class="text-[#800000] font-bold border-b-0 relative after:content-[''] after:absolute after:-bottom-2 after:left-1/2 after:-translate-x-1/2 after:w-1 after:h-1 after:bg-[#800000] after:rounded-full font-serif tracking-widest uppercase text-sm" href="#">O Atelier</a>
+<a class="text-[#6f5a49] font-medium transition-colors hover:text-[#800000] hover:opacity-80 transition-all duration-500 scale-100 active:scale-[0.98] transition-transform font-serif tracking-widest uppercase text-sm" href="#">Noivas</a>
+</nav>
+<!-- Brand Logo -->
+<div class="font-serif text-3xl font-bold tracking-tighter text-[#570000]">MARIBELLA</div>
+<!-- Actions -->
+<div class="flex items-center gap-6">
+<button class="text-[#570000] hover:text-[#800000] hover:opacity-80 transition-all duration-500 scale-100 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+<button class="text-[#570000] hover:text-[#800000] hover:opacity-80 transition-all duration-500 scale-100 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</button>
+<button class="text-[#570000] hover:text-[#800000] hover:opacity-80 transition-all duration-500 scale-100 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow max-w-[1920px] mx-auto w-full px-6 md:px-12 py-12 flex flex-col lg:flex-row gap-12">
+<!-- Left Column: Virtual Try-On Stage -->
+<section class="flex-1 flex flex-col gap-8">
+<header class="max-w-2xl">
+<h1 class="font-headline text-5xl md:text-6xl text-primary tracking-tight mb-4">O Atelier Digital</h1>
+<p class="font-body text-secondary text-lg leading-relaxed">Experimente nossas peças sob medida em seu corpo antes de finalizar sua escolha.</p>
+</header>
+<div class="relative w-full aspect-[3/4] md:aspect-[4/5] rounded-xl overflow-hidden bg-surface-container flex items-center justify-center group">
+<!-- Base Image -->
+<img alt="Model silhouette" class="absolute inset-0 w-full h-full object-cover opacity-80" data-alt="Elegant silhouette of a woman standing gracefully against a soft, warm neutral background, dramatic but soft lighting, editorial luxury fashion photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb9X3CKIyt_erYqhUdSYoxPEUBrPXsQ6BwiycrRtPl44ZoYECTN3jD_eHViGTcQ-0WP9QIcxtqSmo0iuMjhrP1ROjSH0Z6otKiZrnpC01irqA_HRQVHBfTgqvYpJHB1AC97BfG9LggL0YB5Xx_lwQDvCCL96-npt4JH1IQQyKb-xC36-daoxp8Miep-ABFFx9UPgf2eXYQpyFiElMXibK72A-QDHglYgpJChgonD2Sg4GVfkmXJAS2CDxy0Y1myRKDNH1nk8Wri-Ja"/>
+<!-- Overlay Gradients for Depth -->
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+<!-- Scanning Effect Line (Decorative) -->
+<div class="absolute top-1/2 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-primary-container/40 to-transparent shadow-[0_0_15px_rgba(128,0,0,0.3)] transform -translate-y-1/2"></div>
+<!-- Floating AI Status -->
+<div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 glass-panel px-6 py-3 rounded-full flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container animate-pulse" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label text-sm uppercase tracking-[0.1em] text-primary font-medium">Analisando Caimento com IA</span>
+</div>
+</div>
+<!-- Upload / Modify Actions -->
+<div class="flex gap-4 justify-center mt-4">
+<button class="bg-surface-container-low text-on-surface px-8 py-4 rounded-md font-body text-sm hover:bg-surface-container transition-colors flex items-center gap-2"><span class="material-symbols-outlined">add_a_photo</span> Fazer Upload de Foto</button>
+<button class="bg-surface-container-low text-on-surface px-8 py-4 rounded-md font-body text-sm hover:bg-surface-container transition-colors flex items-center gap-2"><span class="material-symbols-outlined">tune</span> Ajustar Proporções</button>
+</div>
+</section>
+<!-- Right Column: Controls & Details -->
+<aside class="w-full lg:w-[480px] flex flex-col gap-10">
+<!-- Selected Item Card -->
+<div class="bg-surface-container p-8 rounded-xl flex flex-col gap-6">
+<div class="flex gap-6 items-start">
+<div class="w-24 h-32 rounded-lg overflow-hidden shrink-0">
+<img alt="Selected Intimate" class="w-full h-full object-cover" data-alt="Close up of delicate deep burgundy lace fabric with subtle sheen, draped elegantly, luxury atelier lighting, dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe_mb15r3ToCYd_0f1Mf29RM_E-CCGkyAqVguw-kttc7Nwr315Y2KK7OBo8hc9x06xuevEeaIFSxLkXSA2IU8Rdlg0jcW1RGRxjX9vCYYXaXRlW2TPtXyf5IaqlvqKE9KTfBGHjMxXBlKng792AUXCuu5Wz4F9SZGTbdi4iozGFWDWMkrwTIxqqzF9reg_Cc5vv3PWB77LYf-n5Cc3cs-IQ5a9NybYZ_EzXaE4uapC4V3t6JvGq5MUA6SIpFaSrm_RkliHsQ48hKIk"/>
+</div>
+<div>
+<span class="font-label text-xs uppercase tracking-[0.1em] text-secondary mb-2 block">Coleção Signature</span>
+<h2 class="font-headline text-2xl text-primary mb-2">Bodysuit Midnight Bloom</h2>
+<p class="font-body text-on-surface-variant text-sm mb-4">Renda Borgonha &amp; Seda</p>
+<p class="font-headline text-xl text-primary">R$ 345,00</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 pt-4 border-t border-surface-variant/20">
+<div class="flex justify-between items-center">
+<span class="font-body text-sm text-secondary">Precisão do Caimento IA</span>
+<span class="font-body text-sm font-medium text-primary">94% de Compatibilidade</span>
+</div>
+<!-- Custom progress bar using bg colors -->
+<div class="h-1 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container w-[94%]"></div>
+</div>
+</div>
+</div>
+<!-- Fit Adjustments -->
+<div class="flex flex-col gap-6">
+<h3 class="font-headline text-xl text-primary">Caimento &amp; Estilo</h3>
+<div class="flex flex-col gap-5">
+<!-- Toggle 1 -->
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-lg">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">layers</span>
+<span class="font-body text-sm text-on-surface">Layering View</span>
+</div>
+<button class="w-12 h-6 rounded-full bg-surface-container flex items-center p-1 relative transition-colors duration-300">
+<div class="w-4 h-4 bg-secondary rounded-full absolute left-1"></div>
+</button>
+</div>
+<!-- Toggle 2 -->
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-lg">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">light_mode</span>
+<span class="font-body text-sm text-on-surface">Iluminação Ambiente (Noite)</span>
+</div>
+<button class="w-12 h-6 rounded-full bg-primary-container flex items-center p-1 relative transition-colors duration-300">
+<div class="w-4 h-4 bg-surface rounded-full absolute right-1"></div>
+</button>
+</div>
+</div>
+</div>
+<!-- Size Selection (Bento-ish) -->
+<div class="flex flex-col gap-4">
+<h3 class="font-headline text-xl text-primary flex items-center justify-between">Escolha o Tamanho <button class="text-xs font-label uppercase tracking-wider text-secondary underline hover:text-primary">Guia de Medidas</button></h3>
+<div class="grid grid-cols-5 gap-3">
+<button class="py-3 border border-outline-variant/30 rounded-md font-body text-sm hover:bg-surface-container transition-colors">PP</button>
+<button class="py-3 bg-surface-container rounded-md font-body text-sm font-medium text-primary">P</button>
+<button class="py-3 border border-outline-variant/30 rounded-md font-body text-sm hover:bg-surface-container transition-colors">M</button>
+<button class="py-3 border border-outline-variant/30 rounded-md font-body text-sm hover:bg-surface-container transition-colors">G</button>
+<button class="py-3 border border-outline-variant/30 rounded-md font-body text-sm hover:bg-surface-container transition-colors">GG</button>
+</div>
+</div>
+<!-- Primary Action -->
+<button class="w-full py-5 rounded-md bg-gradient-to-r from-primary to-primary-container text-white font-body font-medium tracking-wide shadow-[0_10px_30px_rgba(87,0,0,0.1)] hover:shadow-[0_15px_40px_rgba(87,0,0,0.15)] transition-all flex justify-center items-center gap-3 mt-auto">Adicionar à Sacola do Atelier <span class="material-symbols-outlined text-sm">arrow_forward</span></button>
+</aside>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 mt-auto bg-[#efeeeb] tonal shift against background">
+<div class="max-w-7xl mx-auto px-12 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="font-serif text-2xl font-semibold text-[#570000] tracking-tighter">MARIBELLA</div>
+<div class="flex gap-6">
+<a class="text-[#6f5a49] hover:text-[#800000] transition-colors duration-300 font-sans uppercase tracking-[0.25em] text-[10px] font-light" href="#">Privacidade</a>
+<a class="text-[#6f5a49] hover:text-[#800000] transition-colors duration-300 font-sans uppercase tracking-[0.25em] text-[10px] font-light" href="#">Envio</a>
+<a class="text-[#6f5a49] hover:text-[#800000] transition-colors duration-300 font-sans uppercase tracking-[0.25em] text-[10px] font-light" href="#">Serviço Bespoke</a>
+<a class="text-[#6f5a49] hover:text-[#800000] transition-colors duration-300 font-sans uppercase tracking-[0.25em] text-[10px] font-light" href="#">Contato</a>
+</div>
+<div class="text-[#6f5a49] font-sans uppercase tracking-[0.25em] text-[10px] font-light">© 2024 MARIBELLA ATELIER. TODOS OS DIREITOS RESERVADOS.</div>
+</div>
+</footer>
+</body></html>

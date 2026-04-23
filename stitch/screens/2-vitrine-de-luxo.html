@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vitrine de Luxo - Maribella Atelier</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#faf9f6",
+                        "primary": "#570000",
+                        "secondary-fixed-dim": "#ddc1ad",
+                        "inverse-surface": "#2f312f",
+                        "surface-dim": "#dbdad7",
+                        "on-tertiary-fixed-variant": "#1830c2",
+                        "tertiary": "#00137f",
+                        "on-primary-container": "#ff8371",
+                        "on-error": "#ffffff",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#8f0f07",
+                        "surface-variant": "#e3e2e0",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-highest": "#e3e2e0",
+                        "outline": "#8e706c",
+                        "inverse-primary": "#ffb4a8",
+                        "background": "#faf9f6",
+                        "surface-bright": "#faf9f6",
+                        "on-primary-fixed": "#410000",
+                        "secondary": "#6f5a49",
+                        "on-surface-variant": "#5a413d",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#e9e8e5",
+                        "on-tertiary-fixed": "#000c61",
+                        "outline-variant": "#e2bfb9",
+                        "primary-fixed": "#ffdad4",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#0021b9",
+                        "on-secondary-fixed": "#27180b",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#efeeeb",
+                        "surface-container-low": "#f4f3f1",
+                        "on-tertiary-container": "#94a0ff",
+                        "on-secondary-container": "#745f4d",
+                        "on-secondary-fixed-variant": "#564333",
+                        "surface-tint": "#b22b1d",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#dfe0ff",
+                        "primary-container": "#800000",
+                        "secondary-container": "#f7dac5",
+                        "secondary-fixed": "#faddc8",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#bcc2ff",
+                        "inverse-on-surface": "#f2f1ee"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": [
+                            "Noto Serif"
+                        ],
+                        "body": [
+                            "Manrope"
+                        ],
+                        "label": [
+                            "Manrope"
+                        ]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Ambient shadow utility for the Maribella aesthetic */
+        .ambient-shadow {
+            box-shadow: 0 10px 40px -10px rgba(87, 0, 0, 0.08);
+        }
+        
+        /* Subtle scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #e2bfb9;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased selection:bg-primary-container selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 h-24 bg-[#faf9f6]/90 backdrop-blur-xl dark:bg-stone-950/90 border-b-0 flat no-shadows bg-surface-container-low/50">
+<div class="flex justify-between items-center px-12 max-w-[1920px] mx-auto h-full">
+<div class="flex items-center gap-8 md:hidden">
+<button class="text-primary hover:text-primary-container transition-colors">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+<!-- Left Navigation (Desktop) -->
+<ul class="hidden md:flex items-center gap-10">
+<li><a class="font-serif tracking-widest uppercase text-sm text-[#800000] font-bold border-b-0 relative after:content-[''] after:absolute after:-bottom-2 after:left-1/2 after:-translate-x-1/2 after:w-1 after:h-1 after:bg-[#800000] after:rounded-full scale-100 active:scale-[0.98] transition-transform" href="#">Coleções</a></li>
+<li><a class="font-serif tracking-widest uppercase text-sm text-[#6f5a49] dark:text-stone-400 font-medium transition-colors hover:text-[#800000] hover:opacity-80 transition-all duration-500 scale-100 active:scale-[0.98] transition-transform" href="#">Íntimos</a></li>
+<li><a class="font-serif tracking-widest uppercase text-sm text-[#6f5a49] dark:text-stone-400 font-medium transition-colors hover:text-[#800000] hover:opacity-80 transition-all duration-500 scale-100 active:scale-[0.98] transition-transform" href="#">O Ateliê</a></li>
+<li><a class="font-serif tracking-widest uppercase text-sm text-[#6f5a49] dark:text-stone-400 font-medium transition-colors hover:text-[#800000] hover:opacity-80 transition-all duration-500 scale-100 active:scale-[0.98] transition-transform" href="#">Noivas</a></li>
+</ul>
+<!-- Brand Logo -->
+<div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+<a class="font-serif text-3xl font-bold tracking-tighter text-[#570000] dark:text-red-500" href="#">MARIBELLA</a>
+</div>
+<!-- Right Actions -->
+<div class="flex items-center gap-6">
+<!-- Search Bar Placeholder -->
+<div class="hidden lg:flex items-center border-b border-outline-variant/30 pb-1 w-48">
+<span class="material-symbols-outlined text-secondary text-sm mr-2">search</span>
+<input class="bg-transparent border-none outline-none text-sm text-secondary placeholder:text-secondary/50 w-full font-body font-light" placeholder="Buscar..." type="text"/>
+</div>
+<button class="text-[#570000] dark:text-red-200 hover:text-[#800000] hover:opacity-80 transition-all duration-500 scale-100 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="text-[#570000] dark:text-red-200 hover:text-[#800000] hover:opacity-80 transition-all duration-500 scale-100 active:scale-[0.98] transition-transform relative">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute -top-1 -right-1 w-4 h-4 bg-primary-container text-white text-[10px] rounded-full flex items-center justify-center font-body">2</span>
+</button>
+<button class="text-[#570000] dark:text-red-200 hover:text-[#800000] hover:opacity-80 transition-all duration-500 scale-100 active:scale-[0.98] transition-transform hidden sm:block">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-24 pb-32 min-h-screen">
+<!-- Header Section -->
+<header class="max-w-7xl mx-auto px-6 md:px-12 pt-16 pb-20 text-center">
+<h1 class="font-headline text-5xl md:text-7xl lg:text-[5rem] text-primary tracking-tight leading-tight mb-6">Vitrine de Luxo</h1>
+<p class="font-body text-secondary text-lg md:text-xl max-w-2xl mx-auto font-light leading-relaxed">Descubra nossa curadoria de peças íntimas exclusivas, onde o trabalho artesanal encontra o conforto incomparável.</p>
+<!-- Filter/Sort Floating Bar (Glassmorphism) -->
+<div class="mt-16 inline-flex items-center gap-8 bg-surface/80 backdrop-blur-md px-8 py-4 rounded-full ambient-shadow border border-white/20">
+<div class="flex items-center gap-2 cursor-pointer hover:text-primary transition-colors text-sm font-medium tracking-wide uppercase">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+<span>Filtrar</span>
+</div>
+<div class="w-[1px] h-4 bg-outline-variant/40"></div>
+<div class="flex items-center gap-6 text-sm font-body text-secondary">
+<button class="text-primary font-medium">Tudo</button>
+<button class="hover:text-primary transition-colors">Renda</button>
+<button class="hover:text-primary transition-colors">Seda</button>
+<button class="hover:text-primary transition-colors">Noivas</button>
+</div>
+<div class="w-[1px] h-4 bg-outline-variant/40"></div>
+<div class="flex items-center gap-2 cursor-pointer hover:text-primary transition-colors text-sm font-medium tracking-wide uppercase">
+<span>Ordenar</span>
+<span class="material-symbols-outlined text-[20px]">expand_more</span>
+</div>
+</div>
+</header>
+<!-- Product Grid (Asymmetric Editorial Layout) -->
+<section class="max-w-[1920px] mx-auto px-6 md:px-12 lg:px-24">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-24">
+<!-- Product 1: Featured (Spans 2 columns on large screens) -->
+<article class="group lg:col-span-2 relative">
+<div class="relative w-full aspect-[16/9] md:aspect-[2/1] overflow-hidden bg-surface-container-low mb-6">
+<img alt="Burgundy silk slip dress draped elegantly on a mannequin in a softly lit, luxurious room" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Burgundy silk slip dress draped elegantly on a mannequin in a softly lit, luxurious room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADs2zgzZChGzZS0vcg-6vKaMc9cNHQ10w5M7ZU1ujmcsk2p70sjYYctbYrHRtRNnEcYBCqCVBrBUTeaJMjpWWd8laIHSBZv916EbOTLillnfJKBRNToHnmdmonQTtPhMZouodVIHzIAoeOUbeZx8rSd80kC0PrqiIFUzVnnld0BDw6ViW2185uHjAnlEApP8HUsEA0mw9u1H_psh-PM7JLQc7MSbwTz2uPFAITULXlw2D4rEY2zOBvH57ewW9WVrwwcG8IVmSEBn9x"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<button class="absolute bottom-6 right-6 w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-all duration-500 transform translate-y-4 group-hover:translate-y-0 hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-body text-[10px] uppercase tracking-[0.2em] text-secondary mb-2">Seda de Assinatura</p>
+<h2 class="font-headline text-3xl text-primary mb-2">O Slip Rouge</h2>
+<p class="font-body text-secondary-fixed-dim line-clamp-2 max-w-md">Confeccionado em seda pesada de 19 momme, esta peça flui suavemente sobre o corpo.</p>
+</div>
+<div class="text-right">
+<p class="font-body text-xl text-primary font-medium">R$ 420,00</p>
+</div>
+</div>
+</article>
+<!-- Product 2: Portrait -->
+<article class="group relative mt-0 lg:mt-32">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low mb-6">
+<img alt="Close-up of intricate black lace bralette against soft natural lighting" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Close-up of intricate black lace bralette against soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU6VnXuJPsnZiWhkqf7V1mylOfS2BbtWiu8twxEj3tQ_cVS-By4i3nW1OP02yG8hrVjjoP27TNpwQwYOnGwbxriEtpE5WDh8_FT6eZCLGVEqUfQe581BvJclooflAE-dlEGCUc6kouOCe_U_26ayc5A4szvUfY7EKqQetgdkTWpiRunXqdzlIw2YdWRzshxysRDbhifA8AGTxWGQtkdD5lZlNZfEU8GOZJGdtaexZ-KcW6vxm5heLh6kfx4p5-CCi-z_RuGB1-gbXc"/>
+<button class="absolute bottom-6 right-6 w-10 h-10 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-all duration-500 transform translate-y-4 group-hover:translate-y-0 hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+</div>
+<div>
+<p class="font-body text-[10px] uppercase tracking-[0.2em] text-secondary mb-2">Renda Chantilly</p>
+<h2 class="font-headline text-2xl text-primary mb-1">Bralette Noir</h2>
+<p class="font-body text-lg text-primary font-medium">R$ 185,00</p>
+</div>
+</article>
+<!-- Product 3: Portrait -->
+<article class="group relative">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low mb-6">
+<img alt="Soft pink satin robe hanging gracefully with natural sunlight streaming across the fabric" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Soft pink satin robe hanging gracefully with natural sunlight streaming across the fabric" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrfLDL4-2wwI_yTIz-FqPWX-AegV2TLLW4Ls69tYlLvCqg7ShOxhlmE_Da7jRodpuU--kM4NazOhsCVsxiu5NJDuWXEjNc_Bdmij0oI6SEQUkNVlUKs0qh8Lc5XetT4Q92KhQXmzGBW2IcU0V-y5T1lN4UQOQfDEuKQo5IekAr3aMac_BZ0fWY8dwhQaJ6iBllZkWcpkZMXf2KLgsfgCNlcz6ZmfgTCKqk9VrLAUJUuQNBVhYZBdEEx7hMfxGk6cEYRhPLMrmaoYMz"/>
+<button class="absolute bottom-6 right-6 w-10 h-10 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-all duration-500 transform translate-y-4 group-hover:translate-y-0 hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+</div>
+<div>
+<p class="font-body text-[10px] uppercase tracking-[0.2em] text-secondary mb-2">Roupas de Dormir</p>
+<h2 class="font-headline text-2xl text-primary mb-1">Robe de Cetim Blush</h2>
+<p class="font-body text-lg text-primary font-medium">R$ 350,00</p>
+</div>
+</article>
+<!-- Product 4: Landscape (Offset) -->
+<article class="group relative md:col-span-2 lg:col-span-2 lg:ml-24">
+<div class="relative w-full aspect-[4/3] md:aspect-[16/9] overflow-hidden bg-surface-container-low mb-6">
+<img alt="Editorial shot of a woman in elegant ivory bridal lingerie sitting on a vintage velvet sofa" class="w-full h-full object-cover object-top transition-transform duration-1000 group-hover:scale-105" data-alt="Editorial shot of a woman in elegant ivory bridal lingerie sitting on a vintage velvet sofa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBfHPgJ8BJUX7AOJ2OOu9WUyHJEcY2Mla47KXgWXbwgOY8Wg076vUJl4J06bFvdhH6y2N_X3pnBT_JREEKnPt4YdAdGuUOutztnUV_KxBSz8HAwl4dbBd3de2fSCrdt_KS343f9x1xeJhDokYYHRcg2eg5vQPqhp0NtLFzX_uHWUSexUB4h8GyT8xKZV7xii9QHfGTFxdp2Rz6yetRbKeg6fCjCyi7xG3fBl73X18FLkHUOjAPmSJQYUmCfaa2BFSaeo7-HdKzAONt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+<div class="absolute bottom-8 left-8 text-white">
+<p class="font-body text-[10px] uppercase tracking-[0.2em] mb-2 opacity-90">Coleção Noivas</p>
+<h2 class="font-headline text-4xl mb-4">A Suíte Ivory</h2>
+<button class="font-body text-sm tracking-widest uppercase pb-1 border-b border-white/50 hover:border-white transition-colors">Explorar</button>
+</div>
+</div>
+</article>
+<!-- Product 5: Portrait -->
+<article class="group relative lg:-mt-24">
+<div class="relative w-full aspect-[3/5] overflow-hidden bg-surface-container-low mb-6">
+<img alt="Minimalist silk camisole in deep burgundy color hanging against a textured cream wall" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="Minimalist silk camisole in deep burgundy color hanging against a textured cream wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB22fvfnp3hMbgwXPi9J2ttv4ZIkBXrOGIfdL4Yr7-X4NsNn2el_WY8_P1z5q572nDajWMDDaIe3yNV1N-6OeyLt1-_RK3pmoSk5d4VZHJKgG2jeCkYhwc2U3rJbtZs1_D-MnToXP_pObRnBDA-it0YMUagDtSfrL8yBaTtJpVAvwjcOxY1YUIGF-cdU4FqvIb9VBPNab_RA5vPb9HIfYuCrAfHKf4oJNx9hgle6nZ7C5z6iJbtMoBLqZgW7TqKCIcS26oTMw27t7zn"/>
+<button class="absolute bottom-6 right-6 w-10 h-10 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-all duration-500 transform translate-y-4 group-hover:translate-y-0 hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+</div>
+<div>
+<p class="font-body text-[10px] uppercase tracking-[0.2em] text-secondary mb-2">Essenciais</p>
+<h2 class="font-headline text-2xl text-primary mb-1">Regata Bordeaux</h2>
+<p class="font-body text-lg text-primary font-medium">R$ 145,00</p>
+</div>
+</article>
+</div>
+<!-- Load More Action -->
+<div class="mt-32 text-center">
+<button class="group inline-flex flex-col items-center gap-4">
+<span class="font-body text-sm tracking-widest uppercase text-primary font-medium">Descobrir Mais</span>
+<span class="w-[1px] h-12 bg-primary/30 group-hover:h-20 transition-all duration-500"></span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 mt-auto bg-[#efeeeb] dark:bg-stone-950 tonal shift against background flat">
+<div class="max-w-7xl mx-auto px-12 flex flex-col md:flex-row justify-between items-center gap-8">
+<!-- Brand -->
+<div>
+<span class="font-serif text-2xl font-semibold text-[#570000] tracking-tighter">© 2024 MARIBELLA ATELIER. TODOS OS DIREITOS RESERVADOS.</span>
+</div>
+<!-- Links -->
+<ul class="flex flex-wrap justify-center gap-8 md:gap-12">
+<li><a class="font-sans uppercase tracking-[0.25em] text-[10px] font-light text-[#6f5a49] hover:text-[#800000] transition-colors duration-300" href="#">Privacidade</a></li>
+<li><a class="font-sans uppercase tracking-[0.25em] text-[10px] font-light text-[#6f5a49] hover:text-[#800000] transition-colors duration-300" href="#">Envio</a></li>
+<li><a class="font-sans uppercase tracking-[0.25em] text-[10px] font-light text-[#6f5a49] hover:text-[#800000] transition-colors duration-300" href="#">Serviço Sob Medida</a></li>
+<li><a class="font-sans uppercase tracking-[0.25em] text-[10px] font-light text-[#6f5a49] hover:text-[#800000] transition-colors duration-300" href="#">Contato</a></li>
+</ul>
+<!-- Copyright -->
+<div>
+<span class="font-sans uppercase tracking-[0.25em] text-[10px] font-light text-[#6f5a49] dark:text-stone-500">© 2024 MARIBELLA ATELIER. TODOS OS DIREITOS RESERVADOS.</span>
+</div>
+</div>
+</footer>
+</body></html>
